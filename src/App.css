@@ -8,3 +8,15 @@ body {
   background-size: cover;
   background-position: center;
 }
+
+.body-home{
+  display: flex;
+  justify-content: center;
+}
+
+.SignIn-Body{
+  background-color: #020024;
+  width: 50%;
+  margin-top: 7%;
+  border-radius: 40px;
+}

@@ -1,11 +1,13 @@
 import React from 'react'
 import Navbar from '../Navbar/Navbar'
+import SignIn from '../SignIn.jsx/SignIn'
 
 const Home = () => {
   return (
     <div>
         <Navbar />
-        <h1>Hola Home</h1>
+        <div className='body-home'><SignIn /></div>
+        
     </div>
   )
 }
