@@ -6,10 +6,10 @@ import  logoWhite from '../../assets/user-white.png';
 
 const Navbar = () => {
     const navigation = [
-  { name: 'Dashboard', href: '#', current: true },
-  { name: 'Team', href: '#', current: false },
-  { name: 'Projects', href: '#', current: false },
-  { name: 'Calendar', href: '#', current: false },
+  { name: 'Sucursales', href: '#', current: true },
+  { name: 'Contacto', href: '#', current: false },
+  { name: '¿Quienes Somos?', href: '#', current: false },
+ 
 ];
 function classNames(...classes) {
   return classes.filter(Boolean).join(' ')

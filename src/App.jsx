@@ -3,6 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 import Home from './components/Home/Home'
+import Sucursales from './components/Sucursales/Sucursales'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -10,7 +11,8 @@ function App() {
   return (
     <>
      <div className='body'>
-      <Home />
+      {/* <Home /> */}
+      <Sucursales />
      </div>
     </>
   )

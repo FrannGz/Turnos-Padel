@@ -8,7 +8,7 @@ body {
   background-size: cover;
   background-position: center;
 }
-
+/* ------------------------------------------HOME---------------------------------------- */
 .body-home{
   display: flex;
   justify-content: center;
@@ -19,4 +19,18 @@ body {
   width: 50%;
   margin-top: 7%;
   border-radius: 40px;
+}
+/* ------------------------------------------SUCURSALES---------------------------------------- */
+.titulo-sucursales{
+  display: flex;
+  justify-content: center;
+  margin-top: 3%;
+}
+
+.img-sucursales{
+  width: 400px;
+}
+
+.body-sucursales{
+  margin-top: 7%;
 }
